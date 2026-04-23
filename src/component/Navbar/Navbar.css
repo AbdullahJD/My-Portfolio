@@ -1,0 +1,146 @@
+.nav-wrapper {
+    background: rgba(0, 0, 0, 0.1);
+    padding: 0.5rem 0;
+    position: sticky;
+    top: 0;
+    z-index: 30;
+    backdrop-filter: blur(50px);
+}
+
+.nav-content {
+    max-width: 1300px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem 0;
+}
+
+/* LOGO */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: bold;
+    font-size: 18px;
+    color: white;
+    cursor: pointer;
+}
+
+.boldest-icon {
+    color: #a993fe;
+    filter: drop-shadow(0 0 6px #7c66e3);
+}
+
+/* MENU */
+.nav-content ul {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    list-style: none;
+}
+
+.nav-content li {
+    margin: 0 1.5rem;
+}
+
+.menu-item {
+    text-decoration: none;
+    color: #fff;
+    font-size: 0.9rem;
+    font-weight: 500;
+    position: relative;
+    cursor: pointer;
+}
+
+/* underline animation */
+.menu-item::before {
+    content: "";
+    width: 0;
+    height: 0.2rem;
+    background: linear-gradient(90deg, #a993fe, #7c66e3);
+    border-radius: 0.5rem;
+    position: absolute;
+    bottom: -0.6rem;
+    left: 0;
+    opacity: 0;
+    transition: all 0.3s ease;
+}
+
+.menu-item:hover::before {
+    width: 100%;
+    opacity: 1;
+}
+
+/* BUTTON */
+.contact-btn {
+    padding: 0.6rem 2rem;
+    background: linear-gradient(90deg, #a993fe, #7c66e3);
+    color: #fff;
+    border: none;
+    border-radius: 0.2rem;
+    font-size: 0.9rem;
+    font-weight: 500;
+    cursor: pointer;
+    outline: 1.5px solid transparent;
+    transition: all 0.3s ease;
+}
+
+.contact-btn:hover {
+    outline: 1.5px solid #a993fe;
+    background: #000;
+    color: #a993fe;
+}
+
+/* MOBILE MENU BUTTON */
+.menu-btn {
+    width: 2.5rem;
+    height: 2.5rem;
+    background: linear-gradient(90deg, #a993fe, #7c66e3);
+    font-size: 1.5rem;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    border-radius: 0.4rem;
+    color: #fff;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.menu-btn:hover {
+    background: #000;
+    color: #a993fe;
+    border: 1px solid #a993fe;
+}
+
+/* RESPONSIVE */
+
+/* tablets */
+@media (max-width: 1024px) {
+    .nav-wrapper {
+        padding: 0 1.5rem;
+    }
+}
+
+/* mobile */
+@media (max-width: 768px) {
+    .menu-btn {
+        display: flex;
+    }
+
+    .nav-content ul {
+        display: none;
+    }
+
+    .contact-btn {
+        display: none;
+    }
+}
+
+/* small phones */
+@media (max-width: 425px) {
+    .logo span {
+        display: none; /* يخفي النص ويخلي الأيقونة فقط */
+    }
+}
