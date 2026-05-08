@@ -37,7 +37,8 @@ const WorkExperience = () => {
   };
 
   return (
-    <section className="experience-container">
+    <section className="experience-container" id="work">
+      
       <h5>Work Experience</h5>
 
       <div className="experience-content">

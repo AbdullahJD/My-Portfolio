@@ -144,3 +144,7 @@
         display: none; /* يخفي النص ويخلي الأيقونة فقط */
     }
 }
+
+html {
+  scroll-behavior: smooth;
+}

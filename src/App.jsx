@@ -6,6 +6,7 @@ import Skills from './component/Skills/Skills';
 import WorkExperience from './component/WorkExperience/WorkExperience';
 import ContactMe from './component/ContactMe/ContactMe';
 import Footer from './component/Footer/Footer';
+import Projects from './component/Projects/Projects';
 
 const App = () => {
   return (
@@ -17,6 +18,7 @@ const App = () => {
       <Hero /> 
       <Skills />
       <WorkExperience />
+      <Projects />
       <ContactMe /> 
     </div>
     <Footer />

@@ -9,7 +9,7 @@ export const SKILLS = [
         icon: frontendIcon,
         skills: [
             {skill: "HTML5", percentage: "80%"},
-            {skill: "CSS3 (Sass/SCSS", percentage: "90%"},
+            {skill: "CSS3 (SASS/SCSS)", percentage: "90%"},
             {skill: "JavaScript", percentage: "75%"},
             {skill: "React.js", percentage: "80%"},
         ],
@@ -52,33 +52,62 @@ export const SKILLS = [
 
 export const WORK_EXPERIENCE = [
     {
-        title: "Senior Frontend Developer at Tech Innovators",
-        date: "January 2022 - Present",
+        title: "Full Stack Developer at Tech Innovators",
+        date: "January 2023 - Present",
         responsibilities: [
-            "Led a team of frontend developers in the redesign of the company's flagship product, resulting in a 30% increase in user engagement.",
-            "Implemented advanced CSS animations and transitions to enhance the overall user experience.",
-            "Collaborated with UX/UI designers to translate wireframes and mockups into responsive and interactive web interfaces.",
-            "Introduced and integrated Vue.js into the tech stack, improving code maintainability and development efficiency."
+            "Developed and maintained full-stack web applications using React.js and Laravel, delivering scalable and high-performance solutions.",
+            "Built dynamic and interactive user interfaces using React.js and integrated them with backend services powered by Laravel.",
+            "Designed and implemented RESTful APIs using Laravel to support frontend functionality and third-party integrations.",
+            "Managed and optimized MySQL databases, improving query performance and data handling efficiency.",
+            "Implemented authentication and authorization systems using Laravel (Sanctum/Passport).",
+            "Enhanced application performance by applying caching strategies and code optimization techniques.",
         ],
     },
     {
-        title: "Junior Web Developer at Digital Solution",
-        date: "June 2021 - December 2021",
+        title: "Web Developer at Digital Solution",
+        date: "June 2022 - December 2022",
         responsibilities: [
-            "Developed and maintained client websites, ensuring high-quality standards and timely project delivery.",
-            "Implemented SEO best practices, leading to a 25% increase in organic search traffic for key clients.",
-            "Worked closely with the design team to create pixel-perfect, cross-browser-compatible web pages.",
-            "Conducted code reviews and mentored junior developers in adopting best coding practices."
+            "Developed responsive and dynamic web applications using React.js for the frontend and Laravel for the backend.",
+            "Built secure API endpoints using Laravel and integrated them with frontend applications.",
+            "Improved user experience by creating fast and responsive interfaces using React.",
+            "Worked with MySQL databases to efficiently manage and retrieve application data.",
+            "Optimized websites for SEO and overall performance."
         ],
     },
     {
         title: "Frontend Intern at Web Studio",
-        date: "May 2019 - August 2019",
+        date: "May 2021 - August 2021",
         responsibilities: [
-            "Assisted in the development of a new e-commerce platform, contributing to the implementation of frontend features.",
-            "Conducted performance optimization tasks, resulting in a 15% improvement in page load times.",
-            "Participated in daily stand-up meetings and collaborated with senior developers to troubleshoot and resolve issues.",
-            "Gained hands-on experience with version control systems, specifically Git, in a collaborative development environment."
+            "Developed responsive user interfaces using HTML, CSS, and JavaScript, ensuring cross-browser compatibility.",
+            "Built reusable UI components using React.js, improving development efficiency and code organization.",
+            "Collaborated with backend developers to integrate RESTful APIs into frontend applications.",
+            "Optimized website performance by reducing load times and improving rendering efficiency.",
+            "Participated in code reviews and followed best practices for clean and maintainable code.",
+            "Used Git for version control and collaborated within a team-based development environment."
         ],
     }
+];
+
+export const PROJECTS = [
+  {
+    id: 1,
+    title: "Portfolio Website",
+    description: "A personal portfolio built with React.",
+    image: "/projects/portfolio.png",
+    link: "#"
+  },
+  {
+    id: 2,
+    title: "E-commerce App",
+    description: "Simple online store UI using React.",
+    image: "/projects/ecommerce.png",
+    link: "#"
+  },
+  {
+    id: 3,
+    title: "Landing Page",
+    description: "Modern responsive landing page design.",
+    image: "/projects/landing.png",
+    link: "#"
+  }
 ];

@@ -41,6 +41,21 @@
     top: 0.35rem;
 }
 
+/* حل مشكلة اختلاف ارتفاع الكروت داخل السلايدر */
+.experience-content .slick-track {
+  display: flex !important;
+}
+
+.experience-content .slick-slide {
+  height: auto !important;
+  display: flex !important;
+}
+
+.experience-content .slick-slide > div {
+  display: flex;
+  height: 100%;
+}
+
 @media (max-width: 768px) {
   .work-experience {
     margin: 0;

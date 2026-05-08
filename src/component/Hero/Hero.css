@@ -68,8 +68,8 @@
 
 /* ✅ الصورة الشخصية */
 .profile-img {
-    width: clamp(180px, 25vw, 260px);
-    height: clamp(180px, 25vw, 260px);
+    width: clamp(180px, 25vw, 350px);
+    height: clamp(180px, 25vw, 350px);
     object-fit: cover;
     border-radius: 50%;
     border: 3px solid #7c66e3;
